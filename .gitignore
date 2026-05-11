@@ -1,0 +1,15 @@
+__pycache__
+.venv
+.venv_win
+*.pyc
+*.log
+*.pickle
+*.mp4
+
+# Experiment results are large and not reproducible bit-for-bit;
+# keep the directory layout and STUB configs in source control.
+experiments/*
+!experiments/*/
+!experiments/*/configs/
+experiments/*/configs/*
+!experiments/*/configs/STUB*.json
